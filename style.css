@@ -1,0 +1,29 @@
+body{
+    font-family: Arial;
+    background-color: #aeaaaa 
+}
+
+h1{
+    font-family: fantasy;
+    text-align: center;
+    color: black
+}
+
+table{
+    width:100%
+    border-collapse: collapse;
+}
+
+table, th , td {
+    border: 1px solid black;
+}
+
+th{
+    background-color: navy;
+    color: #0bd90f
+}
+
+td{
+    padding: 8px;
+    text-align: center;
+}
